@@ -1,0 +1,482 @@
+[
+  {
+    "owner": "Phil",
+    "team": "UConn",
+    "seed": 2,
+    "region": "East",
+    "wins": 0,
+    "order": 5
+  },
+  {
+    "owner": "Phil",
+    "team": "Iowa State",
+    "seed": 2,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 8
+  },
+  {
+    "owner": "Phil",
+    "team": "Alabama",
+    "seed": 4,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 13
+  },
+  {
+    "owner": "Phil",
+    "team": "Texas",
+    "seed": 11,
+    "region": "West",
+    "wins": 0,
+    "order": 24
+  },
+  {
+    "owner": "Phil",
+    "team": "Wisconsin",
+    "seed": 5,
+    "region": "West",
+    "wins": 0,
+    "order": 27
+  },
+  {
+    "owner": "Phil",
+    "team": "Clemson",
+    "seed": 8,
+    "region": "South",
+    "wins": 0,
+    "order": 34
+  },
+  {
+    "owner": "Phil",
+    "team": "TCU",
+    "seed": 9,
+    "region": "East",
+    "wins": 0,
+    "order": 41
+  },
+  {
+    "owner": "Phil",
+    "team": "Penn",
+    "seed": 14,
+    "region": "South",
+    "wins": 0,
+    "order": 44
+  },
+  {
+    "owner": "Phil",
+    "team": "McNeese",
+    "seed": 12,
+    "region": "South",
+    "wins": 0,
+    "order": 49
+  },
+  {
+    "owner": "Phil",
+    "team": "Wright State",
+    "seed": 14,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 60
+  },
+  {
+    "owner": "Parker",
+    "team": "Arizona",
+    "seed": 1,
+    "region": "West",
+    "wins": 0,
+    "order": 3
+  },
+  {
+    "owner": "Parker",
+    "team": "Gonzaga",
+    "seed": 3,
+    "region": "West",
+    "wins": 0,
+    "order": 10
+  },
+  {
+    "owner": "Parker",
+    "team": "Texas Tech",
+    "seed": 5,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 17
+  },
+  {
+    "owner": "Parker",
+    "team": "UCLA",
+    "seed": 7,
+    "region": "East",
+    "wins": 0,
+    "order": 20
+  },
+  {
+    "owner": "Parker",
+    "team": "Kentucky",
+    "seed": 7,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 25
+  },
+  {
+    "owner": "Parker",
+    "team": "Ohio State",
+    "seed": 8,
+    "region": "East",
+    "wins": 0,
+    "order": 36
+  },
+  {
+    "owner": "Parker",
+    "team": "Texas A&M",
+    "seed": 10,
+    "region": "South",
+    "wins": 0,
+    "order": 39
+  },
+  {
+    "owner": "Parker",
+    "team": "Miami (OH)",
+    "seed": 11,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 46
+  },
+  {
+    "owner": "Parker",
+    "team": "Cal Baptist",
+    "seed": 13,
+    "region": "East",
+    "wins": 0,
+    "order": 53
+  },
+  {
+    "owner": "Parker",
+    "team": "Prairie",
+    "seed": 16,
+    "region": "South",
+    "wins": 0,
+    "order": 56
+  },
+  {
+    "owner": "Keaton",
+    "team": "Duke",
+    "seed": 1,
+    "region": "East",
+    "wins": 0,
+    "order": 1
+  },
+  {
+    "owner": "Keaton",
+    "team": "Kansas",
+    "seed": 4,
+    "region": "East",
+    "wins": 0,
+    "order": 12
+  },
+  {
+    "owner": "Keaton",
+    "team": "Arkansas",
+    "seed": 4,
+    "region": "West",
+    "wins": 0,
+    "order": 15
+  },
+  {
+    "owner": "Keaton",
+    "team": "Tennessee",
+    "seed": 6,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 22
+  },
+  {
+    "owner": "Keaton",
+    "team": "Iowa",
+    "seed": 9,
+    "region": "South",
+    "wins": 0,
+    "order": 29
+  },
+  {
+    "owner": "Keaton",
+    "team": "Saint Louis",
+    "seed": 9,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 32
+  },
+  {
+    "owner": "Keaton",
+    "team": "Missouri",
+    "seed": 10,
+    "region": "West",
+    "wins": 0,
+    "order": 37
+  },
+  {
+    "owner": "Keaton",
+    "team": "Idaho",
+    "seed": 15,
+    "region": "South",
+    "wins": 0,
+    "order": 48
+  },
+  {
+    "owner": "Keaton",
+    "team": "High Point",
+    "seed": 12,
+    "region": "West",
+    "wins": 0,
+    "order": 51
+  },
+  {
+    "owner": "Keaton",
+    "team": "Tennessee State",
+    "seed": 15,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 58
+  },
+  {
+    "owner": "Will",
+    "team": "Houston",
+    "seed": 2,
+    "region": "South",
+    "wins": 0,
+    "order": 4
+  },
+  {
+    "owner": "Will",
+    "team": "Michigan State",
+    "seed": 3,
+    "region": "East",
+    "wins": 0,
+    "order": 9
+  },
+  {
+    "owner": "Will",
+    "team": "North Carolina",
+    "seed": 6,
+    "region": "South",
+    "wins": 0,
+    "order": 18
+  },
+  {
+    "owner": "Will",
+    "team": "BYU",
+    "seed": 6,
+    "region": "West",
+    "wins": 0,
+    "order": 19
+  },
+  {
+    "owner": "Will",
+    "team": "Vanderbilt",
+    "seed": 5,
+    "region": "South",
+    "wins": 0,
+    "order": 26
+  },
+  {
+    "owner": "Will",
+    "team": "South Florida",
+    "seed": 11,
+    "region": "East",
+    "wins": 0,
+    "order": 35
+  },
+  {
+    "owner": "Will",
+    "team": "Santa Clara",
+    "seed": 10,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 40
+  },
+  {
+    "owner": "Will",
+    "team": "Utah State",
+    "seed": 9,
+    "region": "West",
+    "wins": 0,
+    "order": 45
+  },
+  {
+    "owner": "Will",
+    "team": "Hofstra",
+    "seed": 13,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 54
+  },
+  {
+    "owner": "Will",
+    "team": "Troy",
+    "seed": 13,
+    "region": "South",
+    "wins": 0,
+    "order": 55
+  },
+  {
+    "owner": "Henry",
+    "team": "Florida",
+    "seed": 1,
+    "region": "South",
+    "wins": 0,
+    "order": 6
+  },
+  {
+    "owner": "Henry",
+    "team": "Purdue",
+    "seed": 2,
+    "region": "West",
+    "wins": 0,
+    "order": 7
+  },
+  {
+    "owner": "Henry",
+    "team": "Virginia",
+    "seed": 3,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 14
+  },
+  {
+    "owner": "Henry",
+    "team": "Villanova",
+    "seed": 8,
+    "region": "West",
+    "wins": 0,
+    "order": 23
+  },
+  {
+    "owner": "Henry",
+    "team": "Louisville",
+    "seed": 6,
+    "region": "East",
+    "wins": 0,
+    "order": 28
+  },
+  {
+    "owner": "Henry",
+    "team": "Georgia",
+    "seed": 8,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 33
+  },
+  {
+    "owner": "Henry",
+    "team": "Hawai'i",
+    "seed": 13,
+    "region": "West",
+    "wins": 0,
+    "order": 42
+  },
+  {
+    "owner": "Henry",
+    "team": "Furman",
+    "seed": 15,
+    "region": "East",
+    "wins": 0,
+    "order": 43
+  },
+  {
+    "owner": "Henry",
+    "team": "Akron",
+    "seed": 12,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 50
+  },
+  {
+    "owner": "Henry",
+    "team": "Kennesaw State",
+    "seed": 14,
+    "region": "West",
+    "wins": 0,
+    "order": 59
+  },
+  {
+    "owner": "Christophe",
+    "team": "Michigan",
+    "seed": 1,
+    "region": "Midwest",
+    "wins": 0,
+    "order": 2
+  },
+  {
+    "owner": "Christophe",
+    "team": "Illinois",
+    "seed": 3,
+    "region": "South",
+    "wins": 0,
+    "order": 11
+  },
+  {
+    "owner": "Christophe",
+    "team": "Nebraska",
+    "seed": 4,
+    "region": "South",
+    "wins": 0,
+    "order": 16
+  },
+  {
+    "owner": "Christophe",
+    "team": "St. John's",
+    "seed": 5,
+    "region": "East",
+    "wins": 0,
+    "order": 21
+  },
+  {
+    "owner": "Christophe",
+    "team": "Miami (FL)",
+    "seed": 7,
+    "region": "West",
+    "wins": 0,
+    "order": 30
+  },
+  {
+    "owner": "Christophe",
+    "team": "Saint Mary's",
+    "seed": 7,
+    "region": "South",
+    "wins": 0,
+    "order": 31
+  },
+  {
+    "owner": "Christophe",
+    "team": "UCF",
+    "seed": 10,
+    "region": "East",
+    "wins": 0,
+    "order": 38
+  },
+  {
+    "owner": "Christophe",
+    "team": "VCU",
+    "seed": 11,
+    "region": "South",
+    "wins": 0,
+    "order": 47
+  },
+  {
+    "owner": "Christophe",
+    "team": "Northern Iowa",
+    "seed": 12,
+    "region": "East",
+    "wins": 0,
+    "order": 52
+  },
+  {
+    "owner": "Christophe",
+    "team": "North Dakota State",
+    "seed": 14,
+    "region": "East",
+    "wins": 0,
+    "order": 57
+  }
+]
